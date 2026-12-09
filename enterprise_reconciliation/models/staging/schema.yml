@@ -1,0 +1,18 @@
+﻿version: 2
+
+models:
+  - name: stg_ops_orders
+    description: "Deduplicated Ops orders standardized to America/Chicago (CST)."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_finance_ledger
+    description: "Finance recognized revenue ledger."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
