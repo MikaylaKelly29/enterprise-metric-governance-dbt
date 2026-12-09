@@ -1,0 +1,8 @@
+﻿venv/
+enterprise_reconciliation/target/
+enterprise_reconciliation/logs/
+enterprise_reconciliation/dbt_packages/
+enterprise_reconciliation/dev.duckdb*
+__pycache__/
+
+logs/

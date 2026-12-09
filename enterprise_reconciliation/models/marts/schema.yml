@@ -1,0 +1,17 @@
+﻿version: 2
+
+models:
+  - name: mart_reconciled_revenue
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: normalized_status
+        tests:
+          - accepted_values:
+              values: ['delivered', 'delivered_late', 'cancelled', 'void']
+      - name: variance_reason
+        tests:
+          - accepted_values:
+              values: ['matched', 'partial_refund', 'full_cancellation', 'void_exclusion', 'unexplained']
